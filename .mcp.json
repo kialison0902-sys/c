@@ -1,14 +1,11 @@
 {
   "mcpServers": {
     "lark-mcp": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "mcp-remote",
-        "https://lark-mcp.gatexsecurity.com/ou_e666215a1b5fb9c54f61efc195d17bca/mcp",
-        "--header",
-        "Authorization: Bearer ${LARK_MCP_TOKEN}"
-      ]
+      "type": "http",
+      "url": "https://lark-mcp.gatexsecurity.com/ou_e666215a1b5fb9c54f61efc195d17bca/mcp",
+      "headers": {
+        "Authorization": "Bearer ${LARK_MCP_TOKEN}"
+      }
     }
   }
 }
